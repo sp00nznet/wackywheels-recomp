@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- The window is pcrecomp's shared presenter (`runtime/present`, pcrecomp#213) in place of a
+  plain GDI one: Direct3D 11 with five scalings (F12), vivid color (F9), borderless fullscreen
+  (F11, Alt+Enter), the F10 settings menu and `wackywheels.ini`, the picture at 4:3, and an
+  Xbox pad as the keyboard (`controller.ini`). `--scale`, `--look`, `--fullscreen`,
+  `--windowed`, `--gdi` and `--no-pad`.
+
 ## [0.1.0] - 2026-11-20
 
 ### Added

@@ -12,6 +12,7 @@ build\wackywheels.exe --headless --seconds 84 --keys "10:enter+0.3,13:enter+0.3,
 |---|---|
 | `--game DIR` | the game folder, seen by the game as `C:\` (default `game`) |
 | `--headless` | no window |
+| `--scale MODE`, `--look natural\|vivid`, `--fullscreen`, `--windowed`, `--gdi`, `--no-pad` | the window (pcrecomp's presenter): the scaling, the color, fullscreen or not, GDI instead of Direct3D, the pad off |
 | `--seconds S` | quit after S seconds of guest time |
 | `--shot S FILE` | save the screen at S seconds (up to 16) |
 | `--keys "S:key,..."` | press a key at S seconds of guest time: `enter`, `space`, `esc`, `up`, `down`, ...; `key+S` holds it S seconds, `0x48` is a raw scancode |

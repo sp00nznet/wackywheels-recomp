@@ -14,6 +14,23 @@ The lift driver and the build come from the
 
 ![The start of a race](docs/screenshots/race.png)
 
+## What the remaster adds
+
+- **Its own window**: pcrecomp's shared presenter, Direct3D 11 (GDI if that is missing),
+  resizable, or borderless fullscreen with F11 or Alt+Enter; sharp at any size and on high-DPI
+  screens, and it opens where you left it.
+- **Scaling** (F12): sharp-bilinear by default, smooth, CRT, nearest, or whole multiples only;
+  **vivid color** with F9.
+- **A settings menu** (F10, or right-click beside the picture): scaling, color, fullscreen and
+  the pad, kept in `wackywheels.ini`.
+- **An Xbox pad**: the stick, the D-pad and the triggers drive (the arrows), A fires (Ctrl),
+  B is the hand-brake (Alt), Start and Back are Enter and Esc; `controller.ini` beside the exe
+  maps them.
+- **A headless mode** for tests: `--headless` with scripted keys, clicks and screen grabs.
+
+The game is shown at 4:3, as its monitors did. The window is pcrecomp's `runtime/present`,
+shared with the other recompiled DOS games.
+
 ## Getting Started
 
 You need **your own copy**: the Wacky Wheels CD rerelease (the one with the
